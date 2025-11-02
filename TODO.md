@@ -1,4 +1,0 @@
-- [x] Add back the 'Name' TextFormField with its own controller in signup_screen.dart
-- [x] Change signup navigation to LoginScreen instead of HomeScreen
-- [x] Change login navigation to HomeScreen after successful login
-- [x] Set Scaffold backgroundColor to Colors.lightBlue in signup_screen.dart
