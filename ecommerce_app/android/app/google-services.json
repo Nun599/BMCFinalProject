@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855133236805",
+    "project_id": "kid-s-apparel-shop",
+    "storage_bucket": "kid-s-apparel-shop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855133236805:android:cff42249b75559b043bd2c",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGk7UWwAswUOGtYtdc1MqvDRm9uZTqgoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
