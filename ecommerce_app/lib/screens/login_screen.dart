@@ -1,4 +1,5 @@
 import 'package:ecommerce_app/screens/signup_screen.dart';
+import 'package:ecommerce_app/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
@@ -46,6 +47,13 @@ class _LoginScreenState extends State<LoginScreen> {
             content: Text('Login successful!'),
             backgroundColor: Colors.green,
           ),
+        );
+      }
+
+      // Navigate to HomeScreen after successful login
+      if (mounted) {
+        Navigator.of(context).pushReplacement(
+          MaterialPageRoute(builder: (context) => const HomeScreen()),
         );
       }
     } on FirebaseAuthException catch (e) {
